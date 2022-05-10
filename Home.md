@@ -39,7 +39,7 @@ https://coda.io/d/CS398_dmnaoF3a4T2
 
 Editor screen
 
-![theme](uploads/13f06ecb95890b1ae1864002083d39aa/theme.png)
+![theme](theme.png)
 
 ![main_UI_screenshot](uploads/3a1b4edf1f166fa868651a2595db90ea/main_UI_screenshot.png)
 
